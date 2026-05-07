@@ -1,0 +1,9 @@
+{
+    "name": "Bridge",
+    "description": "create work item Bridge Foundation Work",
+    "field": "Civil",
+    "status": "active",
+    "created_at": "2026-05-07 16:53:23",
+    "work_items_count": 0,
+    "communications_count": 0
+}
